@@ -6,6 +6,8 @@ An end-to-end railway passenger demand analytics, forecasting, and evidence-base
 
 - **Live Deployed Dashboard:** https://transitpulsemalaysia.vercel.app/
 - **GitHub Repository:** https://github.com/HONGJIABAO/TransitPulse
+- **Written Report:** [`404 Name Not Found_Datathon2026_Report.pdf`](404%20Name%20Not%20Found_Datathon2026_Report.pdf) (Official MDIT 2026 technical report)
+- **Video Presentation:** [`404 Name Not Found_Datathon2026_VidPre.mp4`](https://drive.google.com/file/d/1nG1Q79W1EzjlbRLHrjLrGUN3KphHOrP7/view?usp=sharing) (Google Drive walkthrough)
 - **Static Data Product:** [`Data Product.pdf`](Data%20Product.pdf) (20-page widescreen 16:9 export)
 - **Evaluator Guide:** [`README.txt`](README.txt) (Plain-text launch instructions, software versions & assumptions)
 - **Licence:** [MIT License](LICENSE) (Application code) · **CC BY 4.0** (Official Malaysian open datasets)
@@ -31,9 +33,9 @@ An end-to-end railway passenger demand analytics, forecasting, and evidence-base
 
 | Deliverable | Package / Filename | Description |
 | :--- | :--- | :--- |
-| **1. Written Report** | `404 Name Not Found_Datathon2026_Report.pdf` | Comprehensive technical and analytical report covering Introduction, Literature Review, Reframed Problem Statement & Scope, Multi-Source Methodology & SDG Alignment, Module 1–4 Findings, Interactive Dashboard Output, Decision-Making Criteria, Conclusion, and APA References. |
+| **1. Written Report** | [`404 Name Not Found_Datathon2026_Report.pdf`](404%20Name%20Not%20Found_Datathon2026_Report.pdf) | Comprehensive technical and analytical report covering Introduction, Literature Review, Reframed Problem Statement & Scope, Multi-Source Methodology & SDG Alignment, Module 1–4 Findings, Interactive Dashboard Output, Decision-Making Criteria, Conclusion, and APA References. |
 | **2. Interactive & Static Data Product** | `404 Name Not Found_Datathon2026_dashboard.zip` | Includes the live Vercel web app (https://transitpulsemalaysia.vercel.app/), complete React + TypeScript + Vite source/build ([`frontend/`](frontend/package.json)), reproducible Python pipelines ([`backend/`](backend/requirements.txt)), 20-page high-resolution static export ([`Data Product.pdf`](Data%20Product.pdf)), plain-text evaluator guide ([`README.txt`](README.txt)), and official Malaysian open datasets (`Data Sources/` in submission archive; raw cache & SHA-256 manifests under `backend/data/`). |
-| **3. Video Presentation** | `404 Name Not Found_Datathon2026_VidPre.mp4` | Concise (< 5-minute) walkthrough demonstrating problem framing, live interactive controls across Modules 1–4, verified findings, operational recommendations, and SDG contributions. |
+| **3. Video Presentation** | [`404 Name Not Found_Datathon2026_VidPre.mp4`](https://drive.google.com/file/d/1nG1Q79W1EzjlbRLHrjLrGUN3KphHOrP7/view?usp=sharing) | Concise (< 5-minute) walkthrough demonstrating problem framing, live interactive controls across Modules 1–4, verified findings, operational recommendations, and SDG contributions. |
 
 ---
 
@@ -69,6 +71,7 @@ TransitPulse Malaysia uses a **decoupled static-analytics architecture** designe
 
 ```text
 TrafficPulse/
+├── 404 Name Not Found_Datathon2026_Report.pdf # Official MDIT 2026 written technical report
 ├── Data Product.pdf                         # 20-page high-resolution 16:9 static dashboard export
 ├── README.txt                               # Plain-text MDIT 2026 evaluator guide (Section B.5)
 ├── README.md                                # Complete repository overview & technical documentation

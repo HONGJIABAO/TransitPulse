@@ -17,6 +17,7 @@ Advisor       : Dr. Ahmad Najmi bin Amerhaider Nuar
                 Universiti Teknologi Malaysia)
 Live Web App  : https://transitpulsemalaysia.vercel.app/
 GitHub Repo   : https://github.com/HONGJIABAO/TransitPulse
+Video Demo    : https://drive.google.com/file/d/1nG1Q79W1EzjlbRLHrjLrGUN3KphHOrP7/view?usp=sharing
 Licence       : MIT License (Code) | CC BY 4.0 (Official Malaysian Open Data)
 
 Summary:
